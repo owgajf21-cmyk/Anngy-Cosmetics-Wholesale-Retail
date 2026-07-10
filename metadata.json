@@ -1,0 +1,8 @@
+{
+  "name": "Anngys Cosmetics",
+  "description": "Premium e-commerce portal for wholesale and retail cosmetics, featuring authentic beauty brands, custom product filters, instant WhatsApp ordering, bulk inquiry management, and an interactive AI beauty assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
